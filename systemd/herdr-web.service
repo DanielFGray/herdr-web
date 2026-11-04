@@ -1,0 +1,18 @@
+# herdr-web: builds the page, then serves it and the bridge to herdr-core.
+# Install: systemctl --user link this file, then enable --now it. The hosts the
+# server answers for are the operator's (HERDR_WEB_HOSTS), so they go in a
+# drop-in beside the link, never in this file.
+[Unit]
+Description=herdr-web
+After=default.target
+
+[Service]
+WorkingDirectory=%h/build/herdr-web
+# A login shell gives the service the PATH the operator's shell has, so it
+# reaches bun and hc without a second copy of that PATH here.
+ExecStart=/bin/zsh -lc 'exec bun run start'
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=default.target
