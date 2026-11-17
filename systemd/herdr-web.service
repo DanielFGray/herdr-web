@@ -13,6 +13,9 @@ WorkingDirectory=%h/build/herdr-web
 ExecStart=/bin/zsh -lc 'exec bun run start'
 Restart=always
 RestartSec=2
+# bun exits 130 on the SIGINT of a stop; that is a clean stop, not a failure,
+# so the unit ends inactive and the next start needs no reset-failed.
+SuccessExitStatus=130
 
 [Install]
 WantedBy=default.target
