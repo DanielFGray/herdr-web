@@ -1,7 +1,5 @@
 # herdr-web
 
-> **Retired.** This project is no longer maintained, and the repository is archived (read-only).
-
 A browser view of your [herdr](https://github.com/herdrdev/herdr-app) terminals, for a desk or a phone.
 
 ![herdr-web on a desk: the spaces sidebar, a Claude Code pane and the quota bar](docs/screenshot.png)
