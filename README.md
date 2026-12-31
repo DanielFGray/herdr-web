@@ -1,6 +1,6 @@
 # herdr-web
 
-> **Retired.** This project is no longer maintained, and the repository is archived (read-only).
+> **Retired.** herdr-web has moved into trellis, where it is the UI host (packages/herdr-web). trellis is not published yet; this repository is archived (read-only).
 
 A browser view of your [herdr](https://github.com/herdrdev/herdr-app) terminals, for a desk or a phone.
 
